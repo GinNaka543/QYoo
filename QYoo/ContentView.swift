@@ -28,6 +28,12 @@ struct ContentView: View {
                     Label("設定", systemImage: "gear")
                 }
                 .tag(3)
+            
+            TestView()
+                .tabItem {
+                    Label("Test", systemImage: "questionmark.circle")
+                }
+                .tag(4)
         }
         .accentColor(.green)
     }
