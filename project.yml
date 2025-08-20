@@ -1,0 +1,23 @@
+name: QYoo
+options:
+  bundleIdPrefix: com.qyoo
+  deploymentTarget:
+    iOS: 16.0
+settings:
+  base:
+    DEVELOPMENT_TEAM: ""
+    PRODUCT_BUNDLE_IDENTIFIER: com.qyoo.app
+targets:
+  QYoo:
+    type: application
+    platform: iOS
+    sources:
+      - QYoo
+    settings:
+      base:
+        INFOPLIST_FILE: QYoo/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.qyoo.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_PREVIEWS: YES
+        DEVELOPMENT_ASSET_PATHS: QYoo
+    dependencies: []

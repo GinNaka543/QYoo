@@ -1,0 +1,382 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00C34D1C49A14B43D27F4E72 /* QYooApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9968E40EE1152A333CDFCA61 /* QYooApp.swift */; };
+		070ADC2E0AE9C7380452ACD9 /* RestSuggestionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32E14DD150268E16B1BADA6A /* RestSuggestionsView.swift */; };
+		2B2EB6BBE49894835F148BC9 /* DataController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F52CDCE0565E6BD3BF66AFDA /* DataController.swift */; };
+		48E31D001E1BE2F17EF8B584 /* CircularScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 341C0B8958D822BA2DF5AABE /* CircularScheduleView.swift */; };
+		4A077A0353A3653B8170AA5C /* AddScheduleItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82386A8D8B3A30FACE5764FB /* AddScheduleItemView.swift */; };
+		5A9BFA52D4C0B6C8C175C2DB /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E5828EFC42C26E7961EA90B /* OnboardingView.swift */; };
+		78DA1EB42B82C7E85F8680E1 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 535C5C582C05F214B388997E /* ContentView.swift */; };
+		7A7D73271F12F2FABE7A562B /* ScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3FAAD479F98FF893B22D9BE /* ScheduleView.swift */; };
+		904E80B0B3DB5E92B1BD9A18 /* TipsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F170F03FDEB284756DA44A61 /* TipsView.swift */; };
+		93973F415CFE0E122B47DADC /* RestType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CA2A17333938B7F40EAD12F /* RestType.swift */; };
+		9D46736F94CBDFC2257E48F1 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13A8C4FB126EE407731AA620 /* SettingsView.swift */; };
+		B65DC69B04BDC89E97ECD464 /* UserSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF281A23243A9E6B8E767990 /* UserSettings.swift */; };
+		C9FB9392F13722637565E653 /* Tips.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CC62EBB064E37A403799421 /* Tips.swift */; };
+		CB5D0042DD514ECABCE059B9 /* ReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45070B0D592F3F15DEC0F2A9 /* ReportView.swift */; };
+		E564478584C8AA10D271F69A /* QYoo.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = A26F3C628FD384535D7B1F8A /* QYoo.xcdatamodeld */; };
+		FFEF4DF87A7E766DA77B4C47 /* Schedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E2AD5FC3F29C3CC146175B /* Schedule.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		13A8C4FB126EE407731AA620 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		32E14DD150268E16B1BADA6A /* RestSuggestionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestSuggestionsView.swift; sourceTree = "<group>"; };
+		341C0B8958D822BA2DF5AABE /* CircularScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularScheduleView.swift; sourceTree = "<group>"; };
+		3E5828EFC42C26E7961EA90B /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		45070B0D592F3F15DEC0F2A9 /* ReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportView.swift; sourceTree = "<group>"; };
+		4BB736B8EC181AB6B9F10F54 /* QYoo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = QYoo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		535C5C582C05F214B388997E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		6CA2A17333938B7F40EAD12F /* RestType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestType.swift; sourceTree = "<group>"; };
+		82386A8D8B3A30FACE5764FB /* AddScheduleItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddScheduleItemView.swift; sourceTree = "<group>"; };
+		8CC62EBB064E37A403799421 /* Tips.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tips.swift; sourceTree = "<group>"; };
+		9285A0E57405BBB1A3A9F4CE /* QYoo.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = QYoo.xcdatamodel; sourceTree = "<group>"; };
+		9968E40EE1152A333CDFCA61 /* QYooApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QYooApp.swift; sourceTree = "<group>"; };
+		AF281A23243A9E6B8E767990 /* UserSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserSettings.swift; sourceTree = "<group>"; };
+		AF539C2A0DF722D3FB6B6F48 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D2E2AD5FC3F29C3CC146175B /* Schedule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Schedule.swift; sourceTree = "<group>"; };
+		F170F03FDEB284756DA44A61 /* TipsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipsView.swift; sourceTree = "<group>"; };
+		F3FAAD479F98FF893B22D9BE /* ScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleView.swift; sourceTree = "<group>"; };
+		F52CDCE0565E6BD3BF66AFDA /* DataController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0126E28596478E2719997C47 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				82386A8D8B3A30FACE5764FB /* AddScheduleItemView.swift */,
+				341C0B8958D822BA2DF5AABE /* CircularScheduleView.swift */,
+				3E5828EFC42C26E7961EA90B /* OnboardingView.swift */,
+				45070B0D592F3F15DEC0F2A9 /* ReportView.swift */,
+				32E14DD150268E16B1BADA6A /* RestSuggestionsView.swift */,
+				F3FAAD479F98FF893B22D9BE /* ScheduleView.swift */,
+				13A8C4FB126EE407731AA620 /* SettingsView.swift */,
+				F170F03FDEB284756DA44A61 /* TipsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		109D61C49828C9F1CB1712B3 /* QYoo */ = {
+			isa = PBXGroup;
+			children = (
+				535C5C582C05F214B388997E /* ContentView.swift */,
+				F52CDCE0565E6BD3BF66AFDA /* DataController.swift */,
+				AF539C2A0DF722D3FB6B6F48 /* Info.plist */,
+				A26F3C628FD384535D7B1F8A /* QYoo.xcdatamodeld */,
+				9968E40EE1152A333CDFCA61 /* QYooApp.swift */,
+				776300900A55E2AB2DC132CB /* Models */,
+				0126E28596478E2719997C47 /* Views */,
+			);
+			path = QYoo;
+			sourceTree = "<group>";
+		};
+		30DB1BFDEA356E659B265071 = {
+			isa = PBXGroup;
+			children = (
+				109D61C49828C9F1CB1712B3 /* QYoo */,
+				C2A15868AEAB364F682B82D1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		776300900A55E2AB2DC132CB /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				6CA2A17333938B7F40EAD12F /* RestType.swift */,
+				D2E2AD5FC3F29C3CC146175B /* Schedule.swift */,
+				8CC62EBB064E37A403799421 /* Tips.swift */,
+				AF281A23243A9E6B8E767990 /* UserSettings.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C2A15868AEAB364F682B82D1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4BB736B8EC181AB6B9F10F54 /* QYoo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		19E114050F5775699CE2DB97 /* QYoo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1D2CCC5D5DA556223960944 /* Build configuration list for PBXNativeTarget "QYoo" */;
+			buildPhases = (
+				596A5DFA9146C5EE25919C3F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QYoo;
+			packageProductDependencies = (
+			);
+			productName = QYoo;
+			productReference = 4BB736B8EC181AB6B9F10F54 /* QYoo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D4C0103084F8F47A966CADBC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					19E114050F5775699CE2DB97 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 62FE6C44AD314958BDC664BE /* Build configuration list for PBXProject "QYoo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 30DB1BFDEA356E659B265071;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 54;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				19E114050F5775699CE2DB97 /* QYoo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		596A5DFA9146C5EE25919C3F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A077A0353A3653B8170AA5C /* AddScheduleItemView.swift in Sources */,
+				48E31D001E1BE2F17EF8B584 /* CircularScheduleView.swift in Sources */,
+				78DA1EB42B82C7E85F8680E1 /* ContentView.swift in Sources */,
+				2B2EB6BBE49894835F148BC9 /* DataController.swift in Sources */,
+				5A9BFA52D4C0B6C8C175C2DB /* OnboardingView.swift in Sources */,
+				E564478584C8AA10D271F69A /* QYoo.xcdatamodeld in Sources */,
+				00C34D1C49A14B43D27F4E72 /* QYooApp.swift in Sources */,
+				CB5D0042DD514ECABCE059B9 /* ReportView.swift in Sources */,
+				070ADC2E0AE9C7380452ACD9 /* RestSuggestionsView.swift in Sources */,
+				93973F415CFE0E122B47DADC /* RestType.swift in Sources */,
+				FFEF4DF87A7E766DA77B4C47 /* Schedule.swift in Sources */,
+				7A7D73271F12F2FABE7A562B /* ScheduleView.swift in Sources */,
+				9D46736F94CBDFC2257E48F1 /* SettingsView.swift in Sources */,
+				C9FB9392F13722637565E653 /* Tips.swift in Sources */,
+				904E80B0B3DB5E92B1BD9A18 /* TipsView.swift in Sources */,
+				B65DC69B04BDC89E97ECD464 /* UserSettings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		037283632B8D3C23E0A8F550 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_ASSET_PATHS = QYoo;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = QYoo/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.qyoo.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		0F5AED46053E18DF64045B69 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qyoo.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B1918995DD5E0283051FD955 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.qyoo.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		CDBD95D8544B31DE9CED5400 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_ASSET_PATHS = QYoo;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = QYoo/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.qyoo.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		62FE6C44AD314958BDC664BE /* Build configuration list for PBXProject "QYoo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F5AED46053E18DF64045B69 /* Debug */,
+				B1918995DD5E0283051FD955 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A1D2CCC5D5DA556223960944 /* Build configuration list for PBXNativeTarget "QYoo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CDBD95D8544B31DE9CED5400 /* Debug */,
+				037283632B8D3C23E0A8F550 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		A26F3C628FD384535D7B1F8A /* QYoo.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				9285A0E57405BBB1A3A9F4CE /* QYoo.xcdatamodel */,
+			);
+			currentVersion = 9285A0E57405BBB1A3A9F4CE /* QYoo.xcdatamodel */;
+			path = QYoo.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = D4C0103084F8F47A966CADBC /* Project object */;
+}
