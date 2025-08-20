@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 54;
+	objectVersion = 63;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -31,7 +31,7 @@
 		341C0B8958D822BA2DF5AABE /* CircularScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularScheduleView.swift; sourceTree = "<group>"; };
 		3E5828EFC42C26E7961EA90B /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		45070B0D592F3F15DEC0F2A9 /* ReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportView.swift; sourceTree = "<group>"; };
-		4BB736B8EC181AB6B9F10F54 /* QYoo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = QYoo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4BB736B8EC181AB6B9F10F54 /* QYoo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QYoo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		535C5C582C05F214B388997E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		6CA2A17333938B7F40EAD12F /* RestType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestType.swift; sourceTree = "<group>"; };
 		82386A8D8B3A30FACE5764FB /* AddScheduleItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddScheduleItemView.swift; sourceTree = "<group>"; };
@@ -131,11 +131,6 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
-				TargetAttributes = {
-					19E114050F5775699CE2DB97 = {
-						DevelopmentTeam = "";
-					};
-				};
 			};
 			buildConfigurationList = 62FE6C44AD314958BDC664BE /* Build configuration list for PBXProject "QYoo" */;
 			compatibilityVersion = "Xcode 14.0";
@@ -147,7 +142,6 @@
 			);
 			mainGroup = 30DB1BFDEA356E659B265071;
 			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 54;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -189,6 +183,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				DEVELOPMENT_ASSET_PATHS = QYoo;
+				DEVELOPMENT_TEAM = 86452XMRK8;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = QYoo/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -330,6 +325,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				DEVELOPMENT_ASSET_PATHS = QYoo;
+				DEVELOPMENT_TEAM = 86452XMRK8;
 				ENABLE_PREVIEWS = YES;
 				INFOPLIST_FILE = QYoo/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
